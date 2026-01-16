@@ -1,0 +1,129 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+  margin: 0; /* Redefinir margem padrão */
+  padding: 0;/* Redefinir preenchimento padrão */
+  box-sizing: border-box;/* Redefinir dimensionamento de caixa padrão */
+  font-family: "Poppins", sans-serif;
+}
+
+body{
+  display: flex; /*define um elemento como um contêiner flexível*/
+  justify-content: center;/*alinha os itens no centro do contêiner flexível, horizontalmente*/
+  align-items: center;/*alinha os itens no centro do contêiner flexível, verticalmente*/
+  height: 100vh;/*define a altura do corpo como 100% da altura da janela de visualização*/  
+  background: url(img/fundo.jpg);
+  background-size: cover;/*faz com que a imagem de fundo cubra todo o contêiner, ajustando seu tamanho conforme necessário*/
+  background-position: center;/*centraliza a imagem de fundo dentro do contêiner*/
+}
+
+.container{
+  width: 400px;
+  background-color: transparent;/*define a cor de fundo como transparente*/
+  border: 2px solid rgba(255, 255,255, .2);/*define uma borda com cor branca semi-transparente*/
+  border-radius: 10px;/*define cantos arredondados para o contêiner*/  
+  color: #fff;/*define a cor do texto como azul claro*/
+  padding: 30px 40px;/*adiciona preenchimento interno ao contêiner*/ 
+  box-shadow: rgb(38, 57, 77) 0px 20px 30px -10px;/*adiciona uma sombra ao redor do contêiner*/ 
+  backdrop-filter: blur(10px);/*aplica um efeito de desfoque ao fundo do contêiner*/
+}
+
+.container h1{
+  font-size: 36px;
+  text-align: center;
+  text-shadow: #343333 2px 3px 2px;
+}
+
+.input-box{
+  position: relative;
+  width: 100%;
+  height: 50px;
+  margin: 30px 0;
+}
+
+.input-box  input{
+  width: 100%;
+  height: 100%;
+  background: transparent;
+  border:2px solid rgba(255, 255,255, .2);
+  border-radius: 40px;
+  outline: none;
+  font-size: 16px;
+  padding: 0 20px;
+  color: #fff;
+  padding: 20px 45px 20px 20px;
+}
+
+.input-box  input::placeholder{
+  color: #fff;
+}
+
+.input-box i{
+  position: absolute;  
+  right: 20px;
+  font-size: 20px;
+  top: 14px;
+}
+
+.remember-forgot{
+  display: flex;
+  justify-content: space-between;
+  margin: -15px 0 15px 0;
+}
+
+/*
+  margin & padding
+
+  1 valor   - margin: 20px; (20px em todos os lados)
+  2 valores - margin: 10px 20px; (10px em cima e embaixo, 20px nas laterais)
+  3 valores - margin: 10px 20px 30px; (10px em cima, 20px nas laterais, 30px embaixo) 
+  4 valores - margin: 10px 20px 30px 40px; (10px em cima, 20px na direita, 30px embaixo, 40px na esquerda)
+
+*/
+
+.remember-forgot label input{
+  accent-color: #fff;
+  margin-right: 8px;
+}
+
+.remember-forgot a{
+  color: #fff;
+  text-decoration: none;
+}
+.remember-forgot a:hover{
+  text-decoration: underline;
+}
+
+.login-btn{
+  width: 100%;
+  height: 45px;
+  background: #fff;
+  border: 2px solid #fff;
+  outline: none;
+  border-radius: 40px;
+  cursor: pointer;
+  font-size: 16px;
+  color: #343333;
+  font-weight: 600;
+  box-shadow: rgb(38, 57, 77);
+}
+
+.login-btn:hover{
+  background: transparent;
+  color: #fff;
+  transition: 0.5s;
+}
+
+.register-link{
+  text-align: center;
+  margin: 20px 0 15px;
+  font-size: 14px;
+}
+.register-link a{
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+}
+.register-link a:hover{
+  text-decoration: underline;
+}
